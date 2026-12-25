@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+.pytest_cache/
+.ruff_cache/
+wandb/
+logs/
+*.onnx
+*.mp4
+# state banks and other generated data (core/paths.py DATA_ROOT)
+/data/
+/videos/
+*.pt
+.claude/settings.local.json
+.vscode/settings.json
